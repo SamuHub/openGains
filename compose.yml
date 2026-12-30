@@ -1,0 +1,88 @@
+# Todo lo necesario para tener la app en marcha: base de datos, API, comida y web. Se configura en .env (ver .env.example).
+name: opengains
+
+x-servicio: &servicio
+  restart: unless-stopped
+  init: true
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment: { POSTGRES_DB: opengains, POSTGRES_USER: opengains, POSTGRES_PASSWORD: "${DB_CLAVE:?Pon DB_CLAVE en .env}" }
+    volumes: [datos:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "opengains"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    <<: *servicio
+    build: { context: ., dockerfile: apps/api/Dockerfile }
+    environment:
+      DATABASE_URL: "postgres://opengains:${DB_CLAVE}@db:5432/opengains"
+      ORIGEN: "${ORIGEN:-http://localhost:8080}"
+      TZ: "${ZONA_HORARIA:-Europe/Madrid}"
+      CABECERA_IP: "${CABECERA_IP:-x-real-ip}"
+      CF_ACCESS_TEAM_DOMAIN: "${CF_ACCESS_TEAM_DOMAIN:-}"
+      CF_ACCESS_AUD: "${CF_ACCESS_AUD:-}"
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8787/api/salud"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  nutricion:
+    <<: *servicio
+    build: apps/nutricion
+    tmpfs: [/tmp]
+    environment: &nutricion
+      DATABASE_URL: "postgresql+psycopg2://opengains:${DB_CLAVE}@db:5432/opengains"
+      TZ: "${ZONA_HORARIA:-Europe/Madrid}"
+      CF_ACCESS_TEAM_DOMAIN: "${CF_ACCESS_TEAM_DOMAIN:-}"
+      CF_ACCESS_AUD: "${CF_ACCESS_AUD:-}"
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  web:
+    build: { context: ., dockerfile: apps/web/Dockerfile }
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/var/cache/nginx, /var/run, /tmp]
+    security_opt: ["no-new-privileges:true"]
+    ports: ["${ESCUCHA:-127.0.0.1}:${PUERTO:-8080}:80"]
+    volumes: ["./mapas:/usr/share/nginx/html/mapas:ro"]
+    depends_on:
+      api: { condition: service_healthy }
+      nutricion: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  # Solo cuando se pide: docker compose run --rm alimentos. Las descargas van a un volumen que se borra con él.
+  alimentos:
+    build: apps/nutricion
+    profiles: [alimentos]
+    entrypoint: ["python", "-m", "importar"]
+    environment: { <<: *nutricion, TMPDIR: /descargas }
+    volumes: [/descargas]
+    depends_on:
+      nutricion: { condition: service_healthy }
+
+volumes:
+  datos:

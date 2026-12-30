@@ -1,0 +1,16 @@
+# Contexto de las imágenes: solo el código.
+**/node_modules
+**/dist
+**/__pycache__
+**/.venv
+**/*.test.ts
+apps/web/public/catalogo
+apps/web/public/mapas
+mapas
+copias
+data-sources
+.git
+docs
+scripts
+.env
+.env.*

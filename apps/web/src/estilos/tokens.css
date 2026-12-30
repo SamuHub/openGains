@@ -1,0 +1,63 @@
+/* Tokens de la estética 2.0 «tinta y rojo» (DESIGN.md). Claro por defecto; el oscuro es su inversión.
+   El tema lo resuelve lib/tema.ts (sistema, claro u oscuro) y queda siempre en data-theme. */
+:root {
+  color-scheme: light;
+  --fondo: #F7F6F2; --tarjeta: #FFFFFF; --relleno: #EFEDE7; --banda: #EAE5D9; --crema: #F1EEDF;
+  --tinta: #0A0A0A; --tinta-2: #5F5D58; --tinta-3: #8C887F; --linea: #E6E2D8; --borde-control: #827D73;
+  --sobre-tinta: #F7F6F2; /* texto sobre un relleno de tinta */
+  --tinta-suave: #22211F; /* píldora interior de los botones de tinta */
+  --rojo: #D7261E; --rojo-texto: #C21F18; --sobre-rojo: #FFFFFF;
+  --rojo-hondo: #8E1712; /* segunda vuelta del anillo de pasos */
+  /* Macros con su tono, apagados para no competir con el rojo. */
+  --macro-proteina: #765D86; --macro-carbos: #506F77; --macro-grasa: #8C5975;
+  /* Presas del rocódromo: son datos, iguales en los dos temas y siempre con borde (`.presa-muestra`). */
+  --presa-blanco: #F4F2EC; --presa-verde: #2E9B4E; --presa-amarillo: #F2C12E; --presa-azul: #2F6BCB; --presa-morado: #7A47B5; --presa-rojo: #D7261E; --presa-negro: #141414;
+  /* Rampas: fuerza y ritmo en rojos (de poco a mucho), y una neutra. */
+  --rampa-0: #EFEDE7; --rampa-1: #F6C9C2; --rampa-2: #EC8F83; --rampa-3: #D7261E; --rampa-4: #9E1B15; --rampa-5: #5E0F0B;
+  --gris-1: #DDD9D0; --gris-2: #B5B0A6; --gris-3: #827D73; --gris-4: #4F4C47; --gris-5: #1F1E1C;
+  /* Mapa */
+  --mapa: #DBD8CE; --mapa-calle: #F7F6F2; --mapa-parque: #C8C9B9; --mapa-agua: #B9C9CB; --ruta-contorno: #FFFFFF;
+  /* Portada negra de Inicio: igual en los dos temas. */
+  --negro: #0A0A0A; --sobre-negro: #F7F6F2; --sobre-negro-2: #BCB7AD; --superficie-negra: #22211F; --rojo-sobre-negro: #FF6A5F;
+  /* Carrera en vivo: negro puro en los dos temas, ahorra batería en OLED. */
+  --negro-oled: #000000;
+  --tinta-oled: #F7F6F2; --tinta-2-oled: #A3A09A; --linea-oled: #2A2A2A; --mando-oled: #1F1F1F; --senal-oled: #FF6A5F; --ritmo-oled: #FF6A5F;
+  /* Forma */
+  --radio-tarjeta: 24px; --radio-cuadro: 14px; --pildora: 999px; --lateral: 20px;
+  --sombra: 0 6px 24px rgba(10, 10, 10, .045);
+  --sombra-flotante: 0 10px 28px rgba(0, 0, 0, .16);
+  --sombra-hoja: 0 -8px 32px rgba(10, 10, 10, .12);
+  --velo: rgba(10, 10, 10, .42);
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  /* Tipografía: títulos y cifras grandes fijas en League Spartan; texto y cifras que cambian (con tnum) en Hanken Grotesk. */
+  --titulo: "League Spartan", system-ui, sans-serif;
+  --texto: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+  --cifras: "Hanken Grotesk", system-ui, sans-serif;
+  /* Safe areas */
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+  --alto-pestanas: calc(68px + var(--sab));
+}
+:root[data-theme="oscuro"] {
+  color-scheme: dark;
+  --fondo: #0A0A0A; --tarjeta: #171717; --relleno: #222120; --banda: #24211C; --crema: #2A2721;
+  --tinta: #F7F6F2; --tinta-2: #A3A09A; --tinta-3: #6E6B65; --linea: #2A2A2A; --borde-control: #79756C;
+  --sobre-tinta: #0A0A0A;
+  --tinta-suave: #DCD8CF;
+  --rojo: #D7261E; --rojo-texto: #FF6A5F; --sobre-rojo: #FFFFFF;
+  --rojo-hondo: #8E1712;
+  --macro-proteina: #AA8EBC; --macro-carbos: #81A6AE; --macro-grasa: #BB8AA7;
+  /* En oscuro la intensidad crece hacia lo claro. */
+  --rampa-0: #222120; --rampa-1: #4A1512; --rampa-2: #86201A; --rampa-3: #D7261E; --rampa-4: #FF6A5F; --rampa-5: #FFC2BB;
+  --gris-1: #2E2D2B; --gris-2: #4F4C47; --gris-3: #7E7A73; --gris-4: #B5B0A6; --gris-5: #E6E2D8;
+  --mapa: #282724; --mapa-calle: #56534D; --mapa-parque: #32352C; --mapa-agua: #344344; --ruta-contorno: #0A0A0A;
+  --sombra: 0 6px 24px rgba(0, 0, 0, .25);
+  --sombra-flotante: 0 10px 28px rgba(0, 0, 0, .5);
+  --sombra-hoja: 0 -12px 32px rgba(0, 0, 0, .5);
+  --velo: rgba(0, 0, 0, .6);
+}

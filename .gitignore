@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+copias/
+
+# Lo que descarga y genera pipeline/ (npm run datos)
+data-sources/
+apps/web/public/catalogo/
+
+# Mapa de las rutas (scripts/mapa.sh)
+mapas/*
+!mapas/.gitkeep
+apps/web/public/mapas/

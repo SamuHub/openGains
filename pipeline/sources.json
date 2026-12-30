@@ -1,0 +1,15 @@
+{
+  "fuerza": {
+    "repo": "https://github.com/hasaneyldrm/exercises-dataset",
+    "commit": "7455efae41b330c265e7cd4b78dfa848e7ce5ebd",
+    "dir": "exercises-dataset",
+    "licencia_datos": "MIT",
+    "licencia_media": "© Gym visual — https://gymvisual.com/ (no cubierta por MIT: no se descarga ni se usa)"
+  },
+  "tresd": {
+    "repo": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "commit": "bb23e63eb1ffb52d192842584e12abadb783ffe4",
+    "dir": "talktofit-3d",
+    "licencia_datos": "MIT (Mustafa Cihat Aykaş); máquinas y bancos de gym3d, MIT (devteamdrew)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "opengains",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm -w @opengains/api run build && npm -w @opengains/web run build",
+    "preview": "npm -w @opengains/web run preview",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p apps/api && tsc -p apps/web",
+    "tipos:nutricion": "node scripts/tipos-nutricion.mjs",
+    "datos": "pipeline/fetch.sh && python3 -I pipeline/build.py data-sources apps/web/public/catalogo && python3 -I pipeline/tresd.py data-sources apps/web/public/catalogo && python3 -I pipeline/ligas/exportar.py"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "engines": { "node": ">=20.19" }
+}

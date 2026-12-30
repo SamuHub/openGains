@@ -1,0 +1,8 @@
+[
+  "/voice/parse",
+  "/voice/parse-stream",
+  "/voice/analyze",
+  "/voice/analyze-stream",
+  "/vision/analyze",
+  "/vision/mock"
+]

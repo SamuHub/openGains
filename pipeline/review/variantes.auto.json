@@ -1,0 +1,641 @@
+{
+ "g-back-extension": {
+  "base": "t-back-extension",
+  "ejercicios": {
+   "f-0573": "Extensión de espalda en máquina",
+   "t-back-extension": "Extensión lumbar en banco",
+   "t-dumbbell-back-extension": "Extensión lumbar con mancuerna"
+  }
+ },
+ "g-bench-press": {
+  "base": "f-0151",
+  "ejercicios": {
+   "f-0025": "Press de banca con barra",
+   "f-0030": "Press de banca con agarre cerrado con barra",
+   "f-0033": "Press de banca declinado con barra",
+   "f-0047": "Press de banca inclinado con barra",
+   "f-0122": "Press de banca con agarre abierto con barra",
+   "f-0151": "Press de banca en polea",
+   "f-0169": "Press de banca inclinado en polea",
+   "f-0289": "Press de banca con mancuernas",
+   "f-0301": "Press de banca declinado con mancuernas",
+   "f-0314": "Press de banca inclinado con mancuernas",
+   "f-0352": "Press de banca con agarre neutro con mancuernas",
+   "f-0748": "Press de banca en multipower",
+   "f-0751": "Press de banca con agarre cerrado en multipower",
+   "f-0753": "Press de banca declinado en multipower",
+   "f-0757": "Press de banca inclinado en multipower",
+   "t-kettlebell-bench-press": "Press de banca con kettlebells",
+   "t-kettlebell-incline-bench-press": "Press inclinado con kettlebells"
+  }
+ },
+ "g-bent-over-row": {
+  "base": "f-1359",
+  "ejercicios": {
+   "f-0027": "Remo inclinado con barra",
+   "f-0118": "Remo inclinado con agarre supino con barra",
+   "f-0293": "Remo inclinado con mancuernas",
+   "f-0292": "Remo inclinado a una mano con mancuerna",
+   "f-1359": "Remo inclinado en multipower"
+  }
+ },
+ "g-bulgarian-split-squat": {
+  "base": "t-bulgarian-split-squat",
+  "ejercicios": {
+   "t-bulgarian-split-squat": "Sentadilla búlgara sin peso",
+   "t-kettlebell-assisted-bulgarian-split-squat": "Sentadilla búlgara con kettlebell y apoyo"
+  }
+ },
+ "g-calf-raise": {
+  "base": "t-seated-calf-raise",
+  "ejercicios": {
+   "f-0594": "Elevación de talones sentado en máquina",
+   "f-0605": "Elevación de talones de pie en máquina",
+   "t-kettlebell-calf-raise": "Elevación de gemelos con kettlebells",
+   "t-seated-calf-raise": "Elevación de gemelos sentado con mancuernas"
+  }
+ },
+ "g-chest-press": {
+  "base": "f-0576",
+  "ejercicios": {
+   "f-0576": "Press de pecho en máquina",
+   "f-1300": "Press de pecho declinado en máquina",
+   "f-1299": "Press de pecho inclinado en máquina",
+   "t-cable-chest-press": "Press de pecho en polea",
+   "t-cable-standing-single-arm-chest-press": "Press de pecho de pie a una mano en polea",
+   "t-lever-incline-single-arm-chest-press": "Press inclinado a una mano en máquina"
+  }
+ },
+ "g-clean-and-press": {
+  "base": "f-0028",
+  "ejercicios": {
+   "f-0028": "Cargada y press con barra",
+   "t-dumbbell-single-arm-clean-and-press": "Cargada y press a una mano con mancuerna"
+  }
+ },
+ "g-cossack-squat": {
+  "base": "t-cossack-squat",
+  "ejercicios": {
+   "t-cossack-squat": "Sentadilla cosaca",
+   "t-dumbbell-cossack-squat": "Sentadilla cosaca con mancuerna"
+  }
+ },
+ "g-crunch": {
+  "base": "f-0277",
+  "ejercicios": {
+   "f-0175": "Crunch de rodillas en polea",
+   "f-0277": "Crunch declinado",
+   "f-1452": "Crunch sentado en máquina"
+  }
+ },
+ "g-curl": {
+  "base": "t-band-curl",
+  "ejercicios": {
+   "f-0031": "Curl con barra",
+   "f-0106": "Curl de pie con agarre cerrado con barra",
+   "f-0113": "Curl de pie con agarre abierto con barra",
+   "f-0868": "Curl en polea",
+   "f-0294": "Curl de bíceps con mancuernas",
+   "f-0318": "Curl inclinado con mancuernas",
+   "f-1670": "Curl de pie a una mano con mancuerna",
+   "f-1677": "Curl de bíceps sentado con mancuernas",
+   "t-band-curl": "Curl de bíceps con banda",
+   "t-kettlebell-curl": "Curl de bíceps con kettlebells"
+  }
+ },
+ "g-dead-bug": {
+  "base": "f-0276",
+  "ejercicios": {
+   "f-0276": "Bicho muerto",
+   "t-dead-bug-weighted": "Dead bug con mancuernas"
+  }
+ },
+ "g-deadlift": {
+  "base": "f-0032",
+  "ejercicios": {
+   "f-0032": "Peso muerto con barra",
+   "f-0300": "Peso muerto con mancuernas",
+   "t-bodyweight-deadlift": "Peso muerto sin peso"
+  }
+ },
+ "g-deficit-romanian-deadlift": {
+  "base": "t-deficit-barbell-romanian-deadlift",
+  "ejercicios": {
+   "t-deficit-barbell-romanian-deadlift": "Peso muerto rumano en déficit con barra",
+   "t-deficit-dumbbell-romanian-deadlift": "Peso muerto rumano en déficit con mancuernas"
+  }
+ },
+ "g-extension": {
+  "base": "f-0607",
+  "ejercicios": {
+   "f-0306": "Extensión de tríceps declinado con mancuernas",
+   "f-0351": "Extensión de tríceps tumbado con mancuernas",
+   "f-2188": "Extensión de tríceps sentado con mancuerna",
+   "f-0423": "Extensión de pie a una mano con mancuerna",
+   "f-0607": "Extensión de tríceps en máquina"
+  }
+ },
+ "g-floor-press": {
+  "base": "t-floor-press",
+  "ejercicios": {
+   "t-barbell-floor-press": "Press en el suelo con barra",
+   "t-floor-press": "Press en el suelo con mancuernas",
+   "t-kettlebell-floor-press": "Press en el suelo con kettlebells"
+  }
+ },
+ "g-fly": {
+  "base": "f-0308",
+  "ejercicios": {
+   "f-0185": "Aperturas tumbado en polea",
+   "f-0227": "Aperturas de pie en polea",
+   "f-0302": "Aperturas declinadas con mancuernas",
+   "f-0308": "Aperturas con mancuernas",
+   "f-0319": "Aperturas inclinadas con mancuernas",
+   "f-0596": "Aperturas sentado en máquina (contractor)"
+  }
+ },
+ "g-front-raise": {
+  "base": "f-0162",
+  "ejercicios": {
+   "f-0041": "Elevación frontal con barra",
+   "f-0162": "Elevación frontal en polea",
+   "f-0310": "Elevación frontal con mancuernas",
+   "f-0834": "Elevación frontal con disco",
+   "t-dumbbell-incline-front-raise": "Elevación frontal en banco inclinado con mancuernas",
+   "t-kettlebell-front-raise": "Elevación frontal con kettlebell"
+  }
+ },
+ "g-front-squat": {
+  "base": "f-0042",
+  "ejercicios": {
+   "f-0042": "Sentadilla frontal con barra",
+   "t-dumbbell-front-squat": "Sentadilla frontal con mancuernas"
+  }
+ },
+ "g-glute-bridge": {
+  "base": "t-band-glute-bridge",
+  "ejercicios": {
+   "f-1409": "Puente de glúteos con barra",
+   "t-band-glute-bridge": "Puente de glúteos con banda"
+  }
+ },
+ "g-goblet-squat": {
+  "base": "f-1760",
+  "ejercicios": {
+   "f-1760": "Sentadilla goblet con mancuerna",
+   "f-0534": "Sentadilla goblet con kettlebell"
+  }
+ },
+ "g-good-morning": {
+  "base": "t-band-good-morning",
+  "ejercicios": {
+   "f-0044": "Buenos días con barra",
+   "t-band-good-morning": "Buenos días con banda",
+   "t-dumbbell-good-morning": "Buenos días con mancuerna"
+  }
+ },
+ "g-hack-squat": {
+  "base": "f-0743",
+  "ejercicios": {
+   "f-0046": "Sentadilla hack con barra",
+   "f-0743": "Sentadilla hack en máquina"
+  }
+ },
+ "g-halo": {
+  "base": "t-dumbbell-halo",
+  "ejercicios": {
+   "t-dumbbell-halo": "Halo con mancuerna",
+   "t-kettlebell-halo": "Halo con kettlebell"
+  }
+ },
+ "g-hammer-curl": {
+  "base": "f-0313",
+  "ejercicios": {
+   "f-0313": "Curl martillo con mancuernas",
+   "f-0320": "Curl martillo inclinado con mancuernas",
+   "f-1671": "Curl martillo de pie a una mano con mancuerna",
+   "t-alternating-hammer-curl": "Curl martillo alterno con mancuernas"
+  }
+ },
+ "g-hammer-strength-iso-lateral-row": {
+  "base": "t-hammer-strength-iso-lateral-row",
+  "ejercicios": {
+   "t-hammer-strength-iso-lateral-row": "Remo en máquina convergente de discos",
+   "t-hammer-strength-single-arm-iso-lateral-row": "Remo a una mano en máquina convergente de discos"
+  }
+ },
+ "g-hip-abduction": {
+  "base": "t-band-hip-abduction",
+  "ejercicios": {
+   "f-0597": "Abducción de cadera sentado en máquina",
+   "t-band-hip-abduction": "Abducción de cadera con banda",
+   "t-cable-hip-abduction": "Abducción de cadera en polea",
+   "t-standing-cable-hip-abduction": "Abducción de cadera de pie en polea"
+  }
+ },
+ "g-hip-thrust": {
+  "base": "t-barbell-hip-thrust",
+  "ejercicios": {
+   "t-barbell-hip-thrust": "Hip thrust con barra",
+   "t-kettlebell-hip-thrust": "Hip thrust con kettlebell",
+   "t-machine-hip-thrust": "Hip thrust en máquina"
+  }
+ },
+ "g-kickback": {
+  "base": "f-0860",
+  "ejercicios": {
+   "f-0860": "Patada de tríceps en polea",
+   "f-0420": "Patada de tríceps de pie con mancuernas"
+  }
+ },
+ "g-lateral-lunge": {
+  "base": "t-dumbbell-lateral-lunge",
+  "ejercicios": {
+   "t-bodyweight-alternating-lateral-lunge": "Zancadas laterales alternas sin peso",
+   "t-dumbbell-lateral-lunge": "Zancada lateral con mancuerna"
+  }
+ },
+ "g-lateral-raise": {
+  "base": "t-band-lateral-raise",
+  "ejercicios": {
+   "f-0192": "Elevación lateral a una mano en polea",
+   "f-0323": "Elevación lateral inclinado a una mano con mancuerna",
+   "f-0334": "Elevación lateral con mancuernas",
+   "f-0396": "Elevación lateral sentado con mancuernas",
+   "f-0584": "Elevación lateral en máquina",
+   "t-band-lateral-raise": "Elevación lateral con banda",
+   "t-band-single-arm-lateral-raise": "Elevación lateral a una mano con banda"
+  }
+ },
+ "g-leaning-lateral-raise": {
+  "base": "t-leaning-cable-lateral-raise",
+  "ejercicios": {
+   "t-leaning-cable-lateral-raise": "Elevación lateral inclinada en polea",
+   "t-leaning-single-arm-dumbbell-lateral-raise": "Elevación lateral inclinada a una mano con mancuerna"
+  }
+ },
+ "g-leg-curl": {
+  "base": "t-band-leg-curl",
+  "ejercicios": {
+   "f-0586": "Curl femoral tumbado en máquina",
+   "f-0599": "Curl femoral sentado en máquina",
+   "t-band-leg-curl": "Curl femoral con banda",
+   "t-stability-ball-leg-curl": "Curl femoral con fitball"
+  }
+ },
+ "g-lunge": {
+  "base": "f-0054",
+  "ejercicios": {
+   "f-0054": "Zancada con barra",
+   "f-0336": "Zancada con mancuernas"
+  }
+ },
+ "g-military-press": {
+  "base": "f-0587",
+  "ejercicios": {
+   "f-1438": "Press militar sentado a dos manos con kettlebells",
+   "f-0553": "Press militar a dos manos con kettlebells",
+   "f-0587": "Press militar en máquina"
+  }
+ },
+ "g-overhead-press": {
+  "base": "t-barbell-overhead-press",
+  "ejercicios": {
+   "f-0091": "Press por encima de la cabeza sentado con barra",
+   "f-0414": "Press por encima de la cabeza alterno de pie con mancuernas",
+   "f-0426": "Press por encima de la cabeza de pie con mancuernas",
+   "t-barbell-overhead-press": "Press militar de pie con barra",
+   "t-cable-overhead-tricep-press": "Extensión de tríceps por encima de la cabeza en polea"
+  }
+ },
+ "g-plyo-push-up": {
+  "base": "f-1306",
+  "ejercicios": {
+   "f-0545": "Flexión pliométrica con kettlebell",
+   "f-1306": "Flexión pliométrica"
+  }
+ },
+ "g-preacher-curl": {
+  "base": "f-0592",
+  "ejercicios": {
+   "f-0372": "Curl en banco Scott con mancuerna",
+   "f-1627": "Curl en banco Scott con agarre cerrado con barra Z",
+   "f-0452": "Curl en banco Scott con agarre prono con barra Z",
+   "f-0592": "Curl en banco Scott en máquina"
+  }
+ },
+ "g-press": {
+  "base": "f-1261",
+  "ejercicios": {
+   "f-1261": "Press declinado en polea",
+   "f-0343": "Press tumbado a una mano con mancuerna",
+   "f-0424": "Press de pie a una mano con palma hacia dentro con mancuerna",
+   "f-0427": "Press de pie con palmas enfrentadas con mancuernas"
+  }
+ },
+ "g-pull-up": {
+  "base": "f-0652",
+  "ejercicios": {
+   "f-0017": "Dominada asistida",
+   "f-0970": "Dominada asistida con banda",
+   "f-0651": "Dominada (agarre neutro)",
+   "f-0652": "Dominada",
+   "f-0841": "Dominada con lastre",
+   "f-1429": "Dominada con agarre abierto"
+  }
+ },
+ "g-pulldown": {
+  "base": "f-0198",
+  "ejercicios": {
+   "f-0198": "Jalón en polea",
+   "t-band-kneeling-pulldown": "Jalón de rodillas con banda",
+   "t-band-seated-pulldown": "Jalón sentado con banda",
+   "t-narrow-pulldown": "Jalón al pecho con agarre estrecho"
+  }
+ },
+ "g-pullover": {
+  "base": "t-band-pullover",
+  "ejercicios": {
+   "f-0073": "Pullover con barra",
+   "f-0375": "Pullover con mancuerna",
+   "f-2285": "Pullover en máquina",
+   "t-band-pullover": "Pullover con banda"
+  }
+ },
+ "g-push-up": {
+  "base": "f-0662",
+  "ejercicios": {
+   "f-0279": "Flexión declinada",
+   "f-0490": "Flexión inclinada con agarre cerrado",
+   "f-0493": "Flexión inclinada",
+   "f-0494": "Flexión inclinada con agarre invertido",
+   "f-3211": "Flexión de rodillas",
+   "f-0662": "Flexión",
+   "f-0656": "Flexión (en fitball)",
+   "t-wide-incline-push-up": "Flexiones inclinadas con agarre ancho"
+  }
+ },
+ "g-pushdown": {
+  "base": "f-0201",
+  "ejercicios": {
+   "f-0201": "Extensión de tríceps en polea",
+   "f-0207": "Extensión de tríceps supina en polea"
+  }
+ },
+ "g-rear-delt-row": {
+  "base": "f-0076",
+  "ejercicios": {
+   "f-0076": "Remo para deltoides posterior con barra",
+   "t-cable-single-arm-rear-delt-row": "Remo para deltoides posterior a una mano en polea"
+  }
+ },
+ "g-rear-delt-row-rope": {
+  "base": "f-0233",
+  "ejercicios": {
+   "f-3697": "Remo para deltoides posterior de rodillas en polea (con cuerda)",
+   "f-0233": "Remo para deltoides posterior de pie en polea (con cuerda)"
+  }
+ },
+ "g-rear-lateral-raise": {
+  "base": "f-0380",
+  "ejercicios": {
+   "f-0380": "Elevación lateral posterior con mancuernas",
+   "t-dumbbell-lying-single-arm-rear-lateral-raise": "Elevación posterior tumbado de lado con mancuerna"
+  }
+ },
+ "g-rear-lunge": {
+  "base": "f-0078",
+  "ejercicios": {
+   "f-0078": "Zancada atrás con barra",
+   "f-0381": "Zancada atrás con mancuernas"
+  }
+ },
+ "g-reverse-curl": {
+  "base": "f-0206",
+  "ejercicios": {
+   "f-0080": "Curl invertido con barra",
+   "f-0206": "Curl invertido en polea"
+  }
+ },
+ "g-reverse-fly": {
+  "base": "f-0383",
+  "ejercicios": {
+   "f-0383": "Aperturas invertidas con mancuernas",
+   "f-0602": "Aperturas invertidas sentado en máquina"
+  }
+ },
+ "g-romanian-deadlift": {
+  "base": "f-0085",
+  "ejercicios": {
+   "f-0085": "Peso muerto rumano con barra",
+   "t-kettlebell-romanian-deadlift": "Peso muerto rumano con kettlebells"
+  }
+ },
+ "g-row": {
+  "base": "t-band-row",
+  "ejercicios": {
+   "f-0214": "Remo sentado alterno a una mano en polea",
+   "f-0861": "Remo sentado en polea",
+   "f-0218": "Remo sentado con agarre abierto en polea",
+   "f-0327": "Remo en banco inclinado con mancuernas",
+   "f-0541": "Remo a una mano con kettlebell",
+   "f-1345": "Remo a dos manos con kettlebells",
+   "t-band-row": "Remo inclinado con banda",
+   "t-cable-single-arm-neutral-grip-row": "Remo a una mano con agarre neutro en polea",
+   "t-kettlebell-single-arm-row": "Remo a una mano en banco con kettlebell"
+  }
+ },
+ "g-russian-twist": {
+  "base": "f-0687",
+  "ejercicios": {
+   "f-0687": "Giro ruso",
+   "t-dumbbell-russian-twist": "Giro ruso con mancuerna"
+  }
+ },
+ "g-shoulder-press": {
+  "base": "f-0997",
+  "ejercicios": {
+   "f-0997": "Press de hombros con banda",
+   "f-0219": "Press de hombros en polea",
+   "f-0361": "Press de hombros a una mano con mancuerna",
+   "f-0405": "Press de hombros sentado con mancuernas",
+   "f-0765": "Press de hombros sentado en multipower"
+  }
+ },
+ "g-shrug": {
+  "base": "f-1018",
+  "ejercicios": {
+   "f-1018": "Encogimiento de hombros con banda",
+   "f-0095": "Encogimiento de hombros con barra",
+   "f-0406": "Encogimiento de hombros con mancuernas",
+   "f-0767": "Encogimiento de hombros en multipower",
+   "t-dumbbell-seated-shrug": "Encogimientos sentado con mancuernas",
+   "t-kettlebell-shrug": "Encogimientos con kettlebells"
+  }
+ },
+ "g-side-bend": {
+  "base": "f-0002",
+  "ejercicios": {
+   "f-0002": "Inclinación lateral a 45°",
+   "f-0222": "Inclinación lateral en polea",
+   "f-0407": "Inclinación lateral con mancuerna"
+  }
+ },
+ "g-single-leg-hip-thrust": {
+  "base": "t-single-leg-hip-thrust",
+  "ejercicios": {
+   "t-dumbbell-single-leg-hip-thrust": "Hip thrust a una pierna con mancuerna",
+   "t-single-leg-hip-thrust": "Hip thrust a una pierna"
+  }
+ },
+ "g-single-leg-split-squat": {
+  "base": "f-0768",
+  "ejercicios": {
+   "f-0099": "Sentadilla búlgara con barra",
+   "f-0410": "Sentadilla búlgara con mancuernas",
+   "f-0768": "Sentadilla búlgara en multipower"
+  }
+ },
+ "g-sit-up": {
+  "base": "f-0735",
+  "ejercicios": {
+   "f-0282": "Abdominal completo declinado",
+   "f-0735": "Abdominal completo"
+  }
+ },
+ "g-snatch": {
+  "base": "t-barbell-snatch",
+  "ejercicios": {
+   "f-3888": "Arrancada a una mano con mancuerna",
+   "t-barbell-snatch": "Arrancada con barra"
+  }
+ },
+ "g-spinal-jefferson-curl": {
+  "base": "t-barbell-spinal-jefferson-curl",
+  "ejercicios": {
+   "t-barbell-spinal-jefferson-curl": "Jefferson curl con barra",
+   "t-bodyweight-spinal-jefferson-curl": "Jefferson curl sin peso",
+   "t-dumbbell-spinal-jefferson-curl": "Jefferson curl con mancuernas",
+   "t-kettlebell-spinal-jefferson-curl": "Jefferson curl con kettlebell"
+  }
+ },
+ "g-squat": {
+  "base": "f-1004",
+  "ejercicios": {
+   "f-1004": "Sentadilla con banda",
+   "f-0413": "Sentadilla con mancuernas",
+   "f-0770": "Sentadilla en multipower",
+   "t-bodyweight-squat": "Sentadilla sin peso"
+  }
+ },
+ "g-step-up": {
+  "base": "f-0431",
+  "ejercicios": {
+   "f-0431": "Subida al cajón con mancuernas",
+   "t-bodyweight-step-up": "Subida al cajón sin peso"
+  }
+ },
+ "g-step-up-knee-drive": {
+  "base": "t-step-up-with-knee-drive",
+  "ejercicios": {
+   "t-barbell-step-up-knee-drive": "Subida al cajón con barra y elevación de rodilla",
+   "t-step-up-with-knee-drive": "Subida al cajón con elevación de rodilla"
+  }
+ },
+ "g-straight-leg-deadlift": {
+  "base": "f-1010",
+  "ejercicios": {
+   "f-1010": "Peso muerto con piernas estiradas con banda",
+   "f-0116": "Peso muerto con piernas estiradas con barra"
+  }
+ },
+ "g-suitcase-carry": {
+  "base": "t-dumbbell-suitcase-carry",
+  "ejercicios": {
+   "t-dumbbell-suitcase-carry": "Paseo con mancuerna a un lado",
+   "t-kettlebell-suitcase-carry": "Paseo con kettlebell a un lado"
+  }
+ },
+ "g-sumo-deadlift": {
+  "base": "f-0117",
+  "ejercicios": {
+   "f-0117": "Peso muerto sumo con barra",
+   "t-kettlebell-sumo-deadlift": "Peso muerto sumo con kettlebell"
+  }
+ },
+ "g-suspension-curl": {
+  "base": "t-suspension-biceps-curl",
+  "ejercicios": {
+   "t-suspension-biceps-curl": "Curl de bíceps en suspensión",
+   "t-suspension-single-arm-biceps-curl": "Curl de bíceps a una mano en suspensión"
+  }
+ },
+ "g-suspension-extension": {
+  "base": "t-suspension-kneeling-triceps-extension",
+  "ejercicios": {
+   "t-suspension-kneeling-triceps-extension": "Extensión de tríceps de rodillas en suspensión",
+   "t-suspension-standing-triceps-extension": "Extensión de tríceps en suspensión"
+  }
+ },
+ "g-suspension-row": {
+  "base": "t-suspension-row",
+  "ejercicios": {
+   "t-suspension-row": "Remo inclinado en suspensión",
+   "t-suspension-single-arm-row": "Remo a una mano en suspensión"
+  }
+ },
+ "g-thruster": {
+  "base": "f-3305",
+  "ejercicios": {
+   "f-3305": "Thruster con barra",
+   "f-0550": "Thruster con kettlebell",
+   "t-dumbbell-thruster": "Thruster con mancuernas"
+  }
+ },
+ "g-tibialis-raise": {
+  "base": "t-tibialis-raise",
+  "ejercicios": {
+   "t-dumbbell-tibialis-raise": "Elevación de tibiales con mancuerna",
+   "t-tibialis-raise": "Elevación de tibiales"
+  }
+ },
+ "g-upright-row": {
+  "base": "f-0246",
+  "ejercicios": {
+   "f-0120": "Remo al mentón con barra",
+   "f-0246": "Remo al mentón en polea",
+   "f-0363": "Remo al mentón a una mano con mancuerna",
+   "f-0437": "Remo al mentón con mancuernas",
+   "t-ez-bar-upright-row": "Remo al mentón con barra Z"
+  }
+ },
+ "g-walking-lunge": {
+  "base": "f-1460",
+  "ejercicios": {
+   "f-1460": "Zancada caminando",
+   "t-barbell-walking-lunge": "Zancadas caminando con barra"
+  }
+ },
+ "g-walking-lunges": {
+  "base": "t-dumbbell-walking-lunges",
+  "ejercicios": {
+   "t-dumbbell-walking-lunges": "Zancadas caminando con mancuernas",
+   "t-kettlebell-walking-lunges": "Zancadas caminando con kettlebells"
+  }
+ },
+ "g-windmill": {
+  "base": "t-dumbbell-windmill",
+  "ejercicios": {
+   "f-0554": "Molino con kettlebell",
+   "t-dumbbell-windmill": "Molino con mancuerna"
+  }
+ },
+ "g-wrist-curl": {
+  "base": "f-0247",
+  "ejercicios": {
+   "f-0125": "Curl de muñeca con barra",
+   "f-0247": "Curl de muñeca en polea",
+   "f-0401": "Curl de muñeca supino sentado con mancuernas"
+  }
+ }
+}
